@@ -8,3 +8,8 @@ Team Members:
 * Muhammad Qadri
 * Kyle Kratkiewicz
 * Tristan Schaub
+
+**Technology Stack**
+* SQL
+* HTML, Javascript, CSS
+* Java
