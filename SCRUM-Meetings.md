@@ -4,7 +4,7 @@
 * Discussed layout of web page
 # 10/3/23
 * Worked on the UML diagram
-# 10/8/2023
+#  10/8/2023
 * User location retrieval
 * Map zoom in and centered to the campus
 * Worked on database 
