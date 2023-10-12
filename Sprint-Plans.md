@@ -5,7 +5,11 @@
 * Retrieve user location
 * Design Database
 ## Results
-* 
+* Obtain the map API using TomTom
+* Got the API key
+* got some of the location programming
+* created a preliminary database to store the waypoints
+* Got the basic structure of the UI
 
 # Sprint 2
 ## Plan
