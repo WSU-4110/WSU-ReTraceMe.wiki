@@ -8,6 +8,15 @@
 * User location retrieval
 * Map zoom in and centered to the campus
 * Worked on database 
+# 10/10/2023
+* Designed waypoints
+* Added Waypoint functionality in placing on map
+* Ability to add/remove waypoints
+* Timestamps
+# 10/12/2023
+* Added UI
+* Deployed to firebase
+* Live link to website
 #  10/31/2023
 * Pull requested/Merged dev to master branch
 * Discussed potential improvements to code stack
