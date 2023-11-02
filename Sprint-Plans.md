@@ -17,6 +17,16 @@
 * Addition of privacy policy popup or link
 * Update map as waypoints are placed
 * Add tags to building locations
+* Store user data locally
+* Update user interface
+* Waypoints set by users
+* Option to remove/clear waypoints
+* Timestamps on waypoints
+* Live location map update
+* Prevent waypoint stacking
+* Waypoints set automatically
+* Console log
+* Privacy Policy
 ## Results
 * 
 
