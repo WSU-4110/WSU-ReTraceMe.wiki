@@ -35,3 +35,4 @@
 * Completed Console Log update
 * Began Notification Indicator process
 * Merged and updated master branch to latest code
+* Discussed potential bugs 
