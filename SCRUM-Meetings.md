@@ -25,3 +25,13 @@
 * Updated app console log 
 * Squashed a few bungs found in code
 * Discussed potential UI updates
+# 11/3/2023
+* Discussed more potential updates
+* Began UI updates
+* Began Console log updates
+# 11/7/2023
+* Completed Initial UI updates
+* Added a dark mode toggle
+* Completed Console Log update
+* Began Notification Indicator process
+* Merged and updated master branch to latest code
