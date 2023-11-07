@@ -28,8 +28,18 @@
 * Console log
 * Privacy Policy
 ## Results
-* 
-
+* Added console log and programmed functionality
+* Map now updates as waypoints are placed/removed as well as when user navigates
+* Data is stored locally in session
+* User interface has been updated 
+* Waypoints can be set/removed by users
+* Waypoints store coordinates and timestamps
+* Landing page contains links to different informational sections
+### Backlog
+* Privacy Policy
+* Update landing page with information
+* Waypoint stacking
+* Update UI for mobile/add bells and whistles 
 # Sprint 3
 ## Plan
 * Update webpage layout for ui/ux
