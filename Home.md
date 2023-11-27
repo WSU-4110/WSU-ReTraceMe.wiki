@@ -10,6 +10,5 @@ Team Members:
 * Tristan Schaub
 
 **Technology Stack**
-* SQL
 * HTML, Javascript, CSS
 * Java
