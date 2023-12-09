@@ -1,3 +1,6 @@
+## Retrospective Meeting times
+15 minutes each 
+
 # Sprint 1
 ## Plan
 * Initialize layout
