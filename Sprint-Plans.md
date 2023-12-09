@@ -43,5 +43,8 @@
 # Sprint 3
 ## Plan
 * Update webpage layout for ui/ux
+* Add a notification bell to signify when a message was added to the console log
+* Complete Privacy Policy alert and attached it to a button on the UIndex page
+*
 ## Results
 * 
