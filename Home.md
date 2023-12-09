@@ -11,7 +11,9 @@ Welcome to the WSU-ReTraceMe wiki!
 * Tristan Schaub
 
 # **Technology Stack**
-* HTML, Javascript, CSS
+* HTML
+* Javascript
+* CSS
 
 # How to use?
 Simply go to: https://wsu-retraceme.web.app/Uindex.html
