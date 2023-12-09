@@ -36,3 +36,12 @@
 * Began Notification Indicator process
 * Merged and updated master branch to latest code
 * Discussed potential bugs 
+# 11/16/2023
+* Discussed Assignment 5
+* Broke functions to test into groups that are manageable per member
+# 11/21/2023
+* Discussed keeping up with documentation
+* Had distinguishable Start and Final Markers added as an FR
+* Talked about adding a NR for a night mode toggle button
+# 11/28/2023
+* Merged Distinguishable Start and Final markers branch to Master
