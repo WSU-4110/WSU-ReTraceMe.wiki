@@ -48,4 +48,6 @@
 # 12/5/2023
 * Met and Discussed finishing touches for the final presentation
 * Discussed final presentation order and points to hit
+* Pushed and Merged NR3 Privacy Policy to Master
+* Pushed and Merged NR7 Application UI formatted well to Master
 * Completed finishing touches to the application for the final presentation
