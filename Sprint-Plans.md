@@ -42,9 +42,13 @@
 * Update UI for mobile/add bells and whistles 
 # Sprint 3
 ## Plan
-* Update webpage layout for ui/ux
+* Update webpage layout for ui/ux for mobile use
 * Add a notification bell to signify when a message was added to the console log
 * Complete Privacy Policy alert and attached it to a button on the UIndex page
-*
+* Fix waypoint stacking
+* Add a Tutorial of how to run the app
 ## Results
-* 
+* Merged NR3 Privacy Policy to Master
+* Merged NR7 Application UI formatted well which fixed mobile use of application
+* Merged FR12 Red dot which shows a notification icon on the bell when console log is updated
+* Deployed latest version of app onto google firebase
