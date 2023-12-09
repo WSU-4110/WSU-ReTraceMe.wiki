@@ -1,3 +1,4 @@
+# Meeting Times: 1.5-2 hours each
 # 9/26/23
 * Met to complete github Wiki
 # 9/27/23
