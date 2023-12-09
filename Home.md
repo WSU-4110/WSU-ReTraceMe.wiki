@@ -11,4 +11,3 @@ Team Members:
 
 **Technology Stack**
 * HTML, Javascript, CSS
-* Java
