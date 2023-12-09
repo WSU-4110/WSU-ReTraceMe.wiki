@@ -45,6 +45,8 @@
 * Talked about adding a NR for a night mode toggle button
 # 11/28/2023
 * Merged Distinguishable Start and Final markers branch to Master
+# 12/2/2023
+* Met up through Zoom and worked on Continuous Integration
 # 12/5/2023
 * Met and Discussed finishing touches for the final presentation
 * Discussed final presentation order and points to hit
